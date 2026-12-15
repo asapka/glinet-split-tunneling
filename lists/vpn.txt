@@ -91,6 +91,8 @@ arc.net
 archive.ph
 archiveofourown.org
 arduino.cc
+arena.net
+arenanet.com
 as6723.net
 assets.heroku.com
 atlassian.com
@@ -415,6 +417,7 @@ grok.x.com
 groq.com
 groupon.com
 guilded.gg
+guildwars2.com
 gulagu.net
 habr.com
 hackernoon.com
