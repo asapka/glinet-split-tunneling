@@ -1,9 +1,11 @@
-name: Update GL.iNet exclusion lists
+name: Update GL.iNet VPN lists
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 */6 * * *'
+
   workflow_dispatch:
+
   push:
     paths:
       - 'custom/**'
@@ -13,12 +15,16 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-vpn-lists
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup Python
@@ -26,7 +32,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generate lists
+      - name: Generate VPN lists
         run: python scripts/generate.py
 
       - name: Commit updated lists
@@ -37,6 +43,8 @@ jobs:
           git add lists/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update exclusion lists"
+            git commit -m "Update VPN routing lists"
             git push
+          else
+            echo "No changes detected"
           fi
