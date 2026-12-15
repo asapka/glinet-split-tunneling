@@ -1,1 +1,6 @@
 # Custom IP networks routed through VPN
+# Guild Wars 2
+18.165.132.43/32
+18.198.36.81/32
+3.121.43.193/32
+3.78.163.250/32
