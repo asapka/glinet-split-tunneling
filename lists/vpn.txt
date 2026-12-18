@@ -32,6 +32,7 @@ a-vrv.akamaized.net
 abercrombie.com
 abook-club.ru
 academy.terrasoft.ua
+accounts.google.com
 activatica.org
 adguard-vpn.com
 adguard.com
@@ -48,6 +49,7 @@ ahrefs.com
 ai-chat.bsg.brave.com
 ai.com
 aircanada.com
+aistudio.google.com
 akc.org
 all3dp.com
 allegro.pl
@@ -85,6 +87,7 @@ api.jetbrains.ai
 api.service-kp.com
 api.theins.info
 api.themoviedb.org
+apis.google.com
 apkmirror.com
 arbat.media
 arc.net
@@ -184,6 +187,7 @@ claude.com
 clevelandclinic.org
 clickup.com
 clip.opus.pro
+cloud.google.com
 cloudtorrents.com
 cms-twdigitalassets.com
 cnd2exp.online
@@ -200,6 +204,7 @@ coldfilm.xyz
 colta.ru
 community.sophos.com
 connect.ngrok-agent.com
+console.cloud.google.com
 contabo.com
 coomer.su
 copilot.microsoft.com
@@ -209,6 +214,7 @@ cpu-monkey.com
 credly.com
 croxyproxy.com
 crunchyroll.com
+csp.withgoogle.com
 csskor.ill.in.ua
 cub.red
 currenttime.tv
@@ -352,6 +358,8 @@ flukenetworks.com
 flyertalk.com
 fn-volga.ru
 fonge.org
+fonts.googleapis.com
+fonts.gstatic.com
 footballapi.pulselive.com
 force-user-content.com
 force.com
@@ -372,6 +380,7 @@ freeimages.com
 freemedia.io
 freeones.com
 fxnetworks.com
+g.co
 g2a.com
 gagadget.com
 gamedistribution.com
@@ -380,6 +389,10 @@ gamestop.com
 gaming.amazon.com
 geforcenow.com
 gelbooru.com
+gemini.google.com
+gemini.gstatic.com
+geminiweb-pa.googleapis.com
+generativelanguage.googleapis.com
 genspark.ai
 geolocation.onetrust.com
 germania.one
@@ -402,6 +415,10 @@ golosameriki.com
 gonift.com
 gonitro.com
 goodreads.com
+google.com
+google.nl
+googleapis.com
+googleusercontent.com
 googlevideo.com
 gpsonextra.net
 gpu-monkey.com
@@ -416,6 +433,7 @@ grok.com
 grok.x.com
 groq.com
 groupon.com
+gstatic.com
 guilded.gg
 guildwars2.com
 gulagu.net
@@ -550,6 +568,8 @@ leafletjs.com
 legalshield.com
 lgeapi.com
 lgthinq.com
+lh3.googleusercontent.com
+lh5.googleusercontent.com
 lib.rus.ec
 libgen.li
 licdn.com
@@ -632,6 +652,7 @@ musical.ly
 musicbrainz.org
 musixmatch.com
 mw2.wiki
+myaccount.google.com
 myanimelist.net
 mydoramy.club
 myheritage.com
@@ -697,10 +718,13 @@ nude-moon.org
 nxp.com
 oaistatic.com
 oaiusercontent.com
+oauth2.googleapis.com
 obozrevatel.com
 ocstore.com
 octopus.do
 oculus.com
+ogads-pa.clients6.google.com
+ogs.google.com
 ohmyswift.ru
 oi.legal
 okx.com
@@ -811,6 +835,7 @@ rbc.ua
 reactflow.dev
 realbooru.com
 realist.online
+reauth.cloud.google.com
 recraft.ai
 reddxxx.com
 redgifs.com
@@ -966,6 +991,7 @@ sputnikipogrom.com
 squadbustersgame.com
 squareup.com
 squietpc.com
+ssl.gstatic.com
 startmail.com
 startpage.com
 static.lostfilm.top
@@ -1127,6 +1153,7 @@ vpnpay.io
 vyos.io
 w.atwiki.jp
 wa.me
+waa-pa.clients6.google.com
 walmart.com
 watchguard.com
 watermarkremover.io
@@ -1154,6 +1181,10 @@ wise.com
 wonderzine.com
 wpengine.com
 wunderground.com
+www.google.com
+www.google.nl
+www.googleapis.com
+www.gstatic.com
 www3.corsair.com
 x-minus.pro
 x.ai
